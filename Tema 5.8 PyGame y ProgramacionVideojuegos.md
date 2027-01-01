@@ -82,7 +82,7 @@ pygame.quit()
 
 El evento QUIT se producirá al pulsar el botón de cerrar la ventana
 
-Vamos a ver ahora cómo podemos dibujar una forma (un rectángulo) que se moverá al pulsar las teclas del curso. [código](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/Tut08_movimientoRectangulo.py)
+Vamos a ver ahora cómo podemos dibujar una forma (un rectángulo) que se moverá al pulsar las teclas del curso. [código](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/Tut08_movimientoRectangulo.py)
 
 ```python
 import pygame
@@ -180,7 +180,7 @@ miImagen = pygame.image.load('./images/python-logo.png')
 ```python
     screen.blit(miImagen,(x, y))
 ```
-[código](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/Tut08.1_movimientoImagen.py)
+[código](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/Tut08.1_movimientoImagen.py)
 
 Ya que sabemos cómo añadir una imagen podemos añadir una imagen de fondo.
 ```python
@@ -206,7 +206,7 @@ Para animar personajes es mejor trabajar con sprites, como explican en [este tut
 Otro ejemplo sencillo es esta implementación del [Juego de la Vida de J. Conway](https://es.wikipedia.org/wiki/Juego_de_la_vida)
 
 
-El [código](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/pygameOfLife.py) es sencillo y lo hice siguiendo el [tutorial de .dotCSV](https://www.youtube.com/watch?v=qPtKv9fSHZY) "Programando el juego de la vida en 10 minutos"
+El [código](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/pygameOfLife.py) es sencillo y lo hice siguiendo el [tutorial de .dotCSV](https://www.youtube.com/watch?v=qPtKv9fSHZY) "Programando el juego de la vida en 10 minutos"
 
 Puedes "sembrar" organismos con el ratón y verás cómo evolucionan
 
@@ -218,7 +218,7 @@ pip3 install numpy
 
 ### pyGame y la cámara
 
-Sin entrar en muchos detalles, vamos a ver un sencillo [ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/T5_pygame_camara.py) de cómo integrar la cámara dentro de nuestro programa Python usando la librería pyGame (más adelante veremos como trabajar con la librería pyGame)
+Sin entrar en muchos detalles, vamos a ver un sencillo [ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/T5_pygame_camara.py) de cómo integrar la cámara dentro de nuestro programa Python usando la librería pyGame (más adelante veremos como trabajar con la librería pyGame)
 
 ```python
 # Ejemplo básico de visualizacióon y captura con la cámara y pyGame

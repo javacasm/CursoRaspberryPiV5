@@ -34,7 +34,7 @@ Aunque éste no pretende ser un curso sobre python, veamos algunos ejemplos.
 
 Es sencillo crear variables, que el usuario les de valores y hacer operaciones entre ellos:
 
-[Código de Suma](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/suma.py)
+[Código de Suma](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/suma.py)
 
 ```python
 # Programa que realiza la suma de dos valores
@@ -50,7 +50,7 @@ print (suma)  # imprimimos su valor
 
 En este ejemplo vamos a ver cómo utilizar sentencias condicionales, para ejecutar un código o no según se cumpla la condición establecida:
 
-[Código de Bisiesto](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/bisiesto.py)
+[Código de Bisiesto](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/bisiesto.py)
 
 ```python
 # Programa que determina si un año es o no bisiesto
@@ -65,7 +65,7 @@ else:
   print ('No es bisiesto!!')
 ```
 
-[Código de días por mes](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/diasMes.py)
+[Código de días por mes](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/diasMes.py)
 
 ```python
 # Nos da los dias que tiene el mes seleccionado

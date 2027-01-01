@@ -27,7 +27,7 @@ La conexión SPI es algo complicada que la I2C, pero tiene la ventaja de una may
 
 Tenemos que activar el driver de SPI en la configuración (vía raspi-config con sudo, claro)
 
-El [ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.4_test_mcd3008.py) sería:
+El [ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.4_test_mcd3008.py) sería:
 
 ```python
 

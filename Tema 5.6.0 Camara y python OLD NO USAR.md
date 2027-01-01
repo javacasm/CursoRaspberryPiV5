@@ -7,7 +7,7 @@ Veamos un par de sencillos ejemplos sobre cómo utilizar la cámara de python
 **Sólo funciona en versiones anteriores a Bullseye** A día de hoy (diciembr de 2021) no se puede usar la cámara desde python en la versión Bullseye
 
 
-Empecemos mostrando la previsualización y luego guardando una imagen en [este ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/T5_camara_captura_imagen.py)
+Empecemos mostrando la previsualización y luego guardando una imagen en [este ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/T5_camara_captura_imagen.py)
 
 ```python
 # Ejemplo básico de previsualización y captura con la camara
@@ -27,7 +27,7 @@ camera.stop_preview() # cierra la previsualización
 
 Hay que recordar que dado que la cámara está conectada directamente a la GPU y la captura pasa directamente a la memoria de vídeo, la previsualización de la cámara **no se ve cuando nos conectamos por VNC**.
 
-Si lo que queremos es grabar vídeo, el código sería [el siguiente](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/T5_camara_captura_video.py)
+Si lo que queremos es grabar vídeo, el código sería [el siguiente](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/T5_camara_captura_video.py)
 
 ```python
 # Ejemplo básico de previsualización y captura de video con la camara

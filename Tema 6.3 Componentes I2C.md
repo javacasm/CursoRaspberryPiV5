@@ -133,14 +133,14 @@ i2cdetect -y 1
 
 Vemos que se ha detectado el LCD en la dirección 0x27 (podemos obtener otros valores como 0x26, 0x30 o 0x3F)
 
-Usaremos el módulo de [I2C_LCD_driver.py](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/I2C_LCD_driver.py) que pondremos en la misma carpeta de nuestro código. Una vez sepamos la dirección de nuestro LCD cambiaremos el valor de la variable "ADDRESS" en el fichero `I2C_LCD_driver.py`. Por ejemplo si nuestro LCD usa 0x27, dejaremos así la variable
+Usaremos el módulo de [I2C_LCD_driver.py](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/I2C_LCD_driver.py) que pondremos en la misma carpeta de nuestro código. Una vez sepamos la dirección de nuestro LCD cambiaremos el valor de la variable "ADDRESS" en el fichero `I2C_LCD_driver.py`. Por ejemplo si nuestro LCD usa 0x27, dejaremos así la variable
 
 ```python
 # LCD direccion, el fabricante nos da ese dato
 ADDRESS = 0x27
 ```
 
-Para probar a ver si funciona todo usamos este [código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.3.test_lcd_i2C.py)
+Para probar a ver si funciona todo usamos este [código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.3.test_lcd_i2C.py)
 
 ```python
 import I2C_LCD_driver
@@ -158,7 +158,7 @@ Veremos el resultado. Hay que recordar que las pantallas LCD tienen un potenció
 
 ![](./images/6.3_lcd_test.png)
 
-Un [ejemplo sencillo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.3.parpadeo_lcd_i2C.py) para hacer que parpadee un texto
+Un [ejemplo sencillo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.3.parpadeo_lcd_i2C.py) para hacer que parpadee un texto
 
 ```python
 import time
@@ -175,7 +175,7 @@ while True:
 
 Donde hemos usado `line` para indicar la línea y `pos` para indicar la columna donde mostrar el texto.
 
-Vamos a hacer ahora un [sencillo reloj](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.3.reloj_lcd_i2C.py) que muestra la fecha y la hora
+Vamos a hacer ahora un [sencillo reloj](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.3.reloj_lcd_i2C.py) que muestra la fecha y la hora
 
 ```python
 import I2C_LCD_driver
@@ -190,7 +190,7 @@ while True:
 	time.sleep(1) # esperamos 1 segundo
 ```
 
-Ahora vamos a hacer un [programa](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.3_ip_lcd_i2C.py) que muestra la dirección IP de nuestra Raspberry Pi, algo muy útil si no tenemos conectada otra pantalla. Para ello nos conectamos a un servidor externo y leemos el extremo local de la conexión.
+Ahora vamos a hacer un [programa](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.3_ip_lcd_i2C.py) que muestra la dirección IP de nuestra Raspberry Pi, algo muy útil si no tenemos conectada otra pantalla. Para ello nos conectamos a un servidor externo y leemos el extremo local de la conexión.
 
 ```python
 # Ejemplo 6.3 de cómo mostrar la IP en la  LCD
@@ -228,7 +228,7 @@ Casi todas estas librerías siguen un esquema similar: primero se llaman a las f
 
 ![](./images/T6.3_oled.png)
 
-Veamos un [ćodigo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.3_oled_text.py) donde se muestra texto usando tipos de letra distintos, también con diferentes tamaños y dibujamos un rectángulo alrededor. También dibujaremos una serie de circulos. Está basado en el ejemplo`ssd1306_pillow_shapes.py` del módulo  `ssd1306` de  Adafruit. 
+Veamos un [ćodigo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.3_oled_text.py) donde se muestra texto usando tipos de letra distintos, también con diferentes tamaños y dibujamos un rectángulo alrededor. También dibujaremos una serie de circulos. Está basado en el ejemplo`ssd1306_pillow_shapes.py` del módulo  `ssd1306` de  Adafruit. 
 
 ```python
 # Adaptado por @javacasm del ejemplo ssd1306_pillow_shapes.py de Adafruit ssd1306 
@@ -324,7 +324,7 @@ Vamos a usar el paquete Python RPi.bme280. Instalamos el módulo RPI.bme280  den
 pip3 install RPi.bme280
 ```
 
-y probamos a ejecutar el [código de ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.3_test_bme280.py)
+y probamos a ejecutar el [código de ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.3_test_bme280.py)
 
 ```python
 import smbus2

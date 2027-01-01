@@ -548,7 +548,7 @@ python3 -m pip install --force-reinstall adafruit-blinka
 
 ```
 
-Para probarlo podemos usar el ejemplo de Adafruit, con solo cambiar el pin al que lo conectamos y el número de leds. En [este ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_neopixels.py) usamos 8 leds conectados al pin 18 (no se pueden usar cualquier pin)
+Para probarlo podemos usar el ejemplo de Adafruit, con solo cambiar el pin al que lo conectamos y el número de leds. En [este ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_neopixels.py) usamos 8 leds conectados al pin 18 (no se pueden usar cualquier pin)
 
 [![Vídeos: Neopixels en acción: 8 neopixels conectados a una Raspberry Pi](https://img.youtube.com/vi/RrPzXzl151A/0.jpg)](https://drive.google.com/file/d/1_SPI8lfhXHtHh0wwTiRqKfDILDBxBeQB/view?usp=sharing)
 
@@ -559,7 +559,7 @@ Un ejemplo típico que es casi obligatorio hacer cuando uno tiene varios leds es
 
 ![Knight Rider Kitt](./images/knighriderkitt.gif)
 
-Este es [un ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_larsson.py) de cómo hacerlo:
+Este es [un ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_larsson.py) de cómo hacerlo:
 
 ```python
 

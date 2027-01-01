@@ -8,7 +8,7 @@ Usaremos el módulo  **paho-mqtt** que permite tanto publicar como suscribirse a
 pip3 install paho-mqtt
 ```
 
-Y lo podemos probar con [ejemplo sencillo como este](https://github.com/javacasm/CursoRaspberryPiV5/raw/master/codigo/testMQTT.py):
+Y lo podemos probar con [ejemplo sencillo como este](https://github.com/javacasm/CursoRaspberryPiV5/raw/main/codigo/testMQTT.py):
 
 Tendremos que poner la ip de nuestra Raspberry sustituyendo la que aparece en el codigo, donde usamos "192.168.1.200"
 

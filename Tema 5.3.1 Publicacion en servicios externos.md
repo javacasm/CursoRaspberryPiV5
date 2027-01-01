@@ -109,7 +109,7 @@ if __name__ == "__main__":
         time.sleep(15)
 ```
 
-[Código del ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_thingspeak.py)
+[Código del ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_thingspeak.py)
 
 Para ejecutarlo:
 

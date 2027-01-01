@@ -49,7 +49,7 @@ Dentro de nuestro entorno virtual instalaremos el módul `rpi_ws281x`, que es ef
 pip install rpi_ws281x
 ```
 
-Un [código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_neopixels.py) para usar los neopixels puede ser el siguiente:
+Un [código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_neopixels.py) para usar los neopixels puede ser el siguiente:
 
 ```python
 import time

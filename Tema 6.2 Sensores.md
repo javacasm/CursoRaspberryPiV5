@@ -184,4 +184,4 @@ while True:
     time.sleep(1) 
 ```
 
-[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.2_test_ds18x20.py)
+[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.2_test_ds18x20.py)

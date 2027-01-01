@@ -100,7 +100,7 @@ Vamos a hacer ahora que Arduino envíe los valores que lee de sus sensores a la 
 
 He ampliado el ejemplo anterior para que envíe los valores de 3 sensores analógicos cada cierto tiempo a la Raspberry. Además podemos cambiar el estado del Led 13 igual como en el ejemplo anterior
 
-Este sería el [programa Arduino](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/sendData2Raspi.ino)
+Este sería el [programa Arduino](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/sendData2Raspi.ino)
 
 ```C++
 #define VERSION "V:1.0"
@@ -170,7 +170,7 @@ long tiempoActual = millis();
 
 El programa python escuchará lo que llega por el puerto serie y lo muestra en pantalla y lo escribe en un fichero. Lo ejecutaremos con 'python3 ReadArduinoData.py'
 
-[Código de ReadArduinoData](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/ReadArduinoData.py)
+[Código de ReadArduinoData](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/ReadArduinoData.py)
 
 ```python
 import serial
@@ -232,7 +232,7 @@ Para utilizarlo necesitamos que Arduino tenga instalado el firmware de Firmata. 
 pip3 install pyFirmata
 ```
 
-Una vez instalado podemos controlar arduino con en [este ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_firmdata.py)
+Una vez instalado podemos controlar arduino con en [este ejemplo](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_firmdata.py)
 
 ```python
 from pyfirmata import Arduino, util

@@ -73,7 +73,7 @@ Necesitaremos un API TOKEN para cada instancia de bot que queremos tener en ejec
 
 Si queremos podemos entrar en la versión web de telegram [**web.telegram.org**](http://web.telegram.org) en la máquina donde vamos a usar el bot y validamos nuestro inicio de sesión con el código que se nos enviará. De esta manera tenemos acceso al Token para poder usarlo.
 
-Vamos a empezar por el ejemplo [echobot](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/echoBot.py), un ejemplo de Bot de Telegram que repite lo que le decimos. He modificado levemente el código para que en caso de que el mensaje sea "hi" conteste con un mensaje especial usando el nombre del usuario.
+Vamos a empezar por el ejemplo [echobot](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/echoBot.py), un ejemplo de Bot de Telegram que repite lo que le decimos. He modificado levemente el código para que en caso de que el mensaje sea "hi" conteste con un mensaje especial usando el nombre del usuario.
 
 Ahora tenemos que **sustituir nuestro token del canal en el código** de echobot.py y lo ejecutamos con:
 

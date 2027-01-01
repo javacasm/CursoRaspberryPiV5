@@ -141,7 +141,7 @@ while True:  	# Repetimos en bucle para siempre
 	sleep(1)	# Esperamos otro segundo
 ```
 
-[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_led.py)
+[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_led.py)
 
 Podemos utilizar el editor Thonny para ejecutar los siguientes ejemplos 
 
@@ -166,7 +166,7 @@ button.wait_for_press() # Espera hasta que se pulse el botón
 print('Me has pulsado') # Nos informa de que se ha pulsado
 ```
 
-[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/Test_boton.py)
+[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/Test_boton.py)
 
 Fácilmente podemos mezclar los dos ejemplos, haciendo que el led se encienda durante un tiempo cuando pulsemos
 
@@ -232,7 +232,7 @@ while True:
     led.value = 1  # a tope e brillo
     sleep(1)
 ```
-[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/test_led_pwm.py)
+[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/test_led_pwm.py)
 
 (Más adelante usaremos esta característica para controlar la velocidad de rotación de un motor)
 

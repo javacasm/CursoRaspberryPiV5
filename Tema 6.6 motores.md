@@ -95,7 +95,7 @@ while True:  # Bucle para siempre
     sleep(5)		  # Esperamos 5 segundos
 ```
 
-[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.6.Test_motores.py)
+[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.6.Test_motores.py)
 
 Y nuestros motores deben de moverse hacia adelante y hacia atrás
 
@@ -160,7 +160,7 @@ while True:					# bucle infinito
     sleep(2)				# esperamos 2 segundos
 ```
 
-[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/master/codigo/T6.6.test_servo.py)
+[Código](https://github.com/javacasm/CursoRaspberryPiV5/blob/main/codigo/T6.6.test_servo.py)
 
 
 ### RaspiRobot
